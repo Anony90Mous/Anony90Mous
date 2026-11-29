@@ -5,7 +5,7 @@
 Desenvolvo sistemas web completos, APIs RESTful, aplicações com bancos de dados relacionais e integrações com IoT. Atuei como estagiário/desenvolvedor back-end no **Projeto Smart Campus UNESC** *(Gerência de Inovação / parceria CRIO)* e venho construindo projetos reais em equipe e autorais com foco em código limpo, arquitetura em camadas e boas práticas.
 
 - 🎓 Cursando **Bacharelado em Ciência da Computação — UNESC** *(previsão de conclusão: 2028)*
-- 💻 Experiência prática com **Node.js, TypeScript, Go, Java (Spring Boot), React, Angular, PostgreSQL, Docker e IoT (ESP32 + MQTT)**
+- 💻 Experiência prática com **Node.js, TypeScript, Go, Java (Spring Boot), Angular, PostgreSQL, Docker e IoT (ESP32 + MQTT)**
 - 🦻 **PCD (Deficiente Auditivo)** — comunicação objetiva, autonomia e foco em resolução de problemas
 - 🎮 Nas horas vagas curto jogar com amigos, ler mangás e assistir animes
 
@@ -32,7 +32,6 @@ Desenvolvo sistemas web completos, APIs RESTful, aplicações com bancos de dado
 ![Swagger](https://img.shields.io/badge/Swagger_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 **Front-end & Mobile**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
@@ -54,7 +53,7 @@ Desenvolvo sistemas web completos, APIs RESTful, aplicações com bancos de dado
 | Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
 | **Smart Campus (UNESC / CRIO)** *(privado)* | Plataforma IoT de monitoramento ambiental em tempo real e automação no campus | `Node.js` `Express` `Prisma` `PostgreSQL` `Angular` `Docker` `MQTT` `ESP32` |
-| **YouTag** *(privado)* | API REST multi-tenant para controle de estoque, lotes e alertas de validade | `Go` `PostgreSQL` `sqlc` `Goose` `JWT` `Swagger` `React` `TypeScript` |
+| **YouTag** *(privado)* | API REST multi-tenant para controle de estoque, lotes e alertas de validade | `Go` `PostgreSQL` `sqlc` `Goose` `JWT` `Swagger` |
 | **[Controle de Acesso IoT (Portão Inteligente)](https://github.com/Anony90Mous/Controle-de-acesso-de-port-o-ESP32-RFID-Ultrassom-Servo)** | Controle de acesso embarcado com dupla verificação (Ultrassom + RFID) e comunicação MQTT | `C++` `ESP32` `PlatformIO` `RFID` `MQTT` |
 | **[API de Gerenciamento de Biblioteca](https://github.com/Anony90Mous/Sistema-de-Gerenciamento-de-Biblioteca)** | API RESTful autoral para gestão de acervo, usuários e empréstimos *(em desenvolvimento)* | `Java 21` `Spring Boot` `PostgreSQL` `Flyway` `Swagger` |
 | **[ClipMaker — Clipes Virais com IA](https://github.com/Anony90Mous/Clipe-com-IA)** | Transcrição e recorte automático de trechos virais de vídeos usando IA (NLW Rocketseat) | `JavaScript` `Gemini API` `Cloudinary` `HTML5` `CSS3` |
